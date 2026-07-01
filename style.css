@@ -9,22 +9,62 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-family: "Source Sans 3";
 }
 
 .recipe_card {
     background: #fff7fc;
-    min-width: 350px;
-    /* height: 700px; */
-    /* margin: 40px; */
-    border-radius: 10px;
-    /* display: flex; */
-    justify-content: center;
-    align-items: center;
+   width: 350px;
+   display: flex;
+   justify-content: center;
+   margin: 40px;
+   border-radius: 15px;
+
 }
 
 .container {
-    border: 1px solid;
-    /* height: 650px; */
-    /* margin: 25px; */
+    /* border: 1px solid; */
+    width: 300px;
+    margin: 20px;
+    
+}
 
+h2{
+    color: #834B39;
+}
+h3{
+    color: #885e54;
+}
+ul:first-of-type{
+    padding-left: 25px;
+    background: #e7d1cb;
+}
+ul{
+    padding: 15px;
+}
+ol{
+    padding-left: 15px;
+}
+.intro{
+    /* margin-bottom: 10px; */
+}
+.instructions{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+table{
+    margin-top: 20px;
+   width: 290px; 
+   background:#f1e6e3;
+   border-radius: 15px;
+   padding: 10px;
+   box-shadow: 1px 1px 5px -2px #8b807c;
+}
+td{
+    border-bottom: 1px solid #cec7c5;
+    border-radius: 3px;
+}
+th{
+    text-align: left;
+    color: #885e54;
 }
